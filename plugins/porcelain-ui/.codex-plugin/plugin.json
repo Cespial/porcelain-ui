@@ -1,0 +1,38 @@
+{
+  "name": "porcelain-ui",
+  "version": "1.0.0",
+  "description": "Build, harvest, and review production interfaces against the Porcelain UI quality bar.",
+  "author": {
+    "name": "Cristian Espinal",
+    "url": "https://github.com/Cespial"
+  },
+  "homepage": "https://ui.cespial.co/porcelain/skills",
+  "repository": "https://github.com/Cespial/porcelain-ui",
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "ux",
+    "design-systems",
+    "accessibility",
+    "motion",
+    "frontend"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Porcelain UI",
+    "shortDescription": "Build and audit production UI with a strict craft bar.",
+    "longDescription": "A rigorous, evidence-led loop for harvesting references, building coherent interfaces, and reviewing the result across interaction, motion, accessibility, responsiveness, trust, and visual quality.",
+    "developerName": "Cristian Espinal",
+    "category": "Productivity",
+    "capabilities": [
+      "Write",
+      "Review"
+    ],
+    "websiteURL": "https://ui.cespial.co/porcelain/skills",
+    "defaultPrompt": [
+      "Build this interface to the Porcelain production-quality bar.",
+      "Audit this UI and return only evidence-backed findings.",
+      "Turn these references into a reconstructible adoption plan."
+    ]
+  }
+}

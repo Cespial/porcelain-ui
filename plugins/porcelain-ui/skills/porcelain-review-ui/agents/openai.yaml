@@ -1,0 +1,4 @@
+interface:
+  display_name: "Porcelain Review UI"
+  short_description: "Audit interfaces against the Porcelain craft bar"
+  default_prompt: "Use $porcelain-review-ui to audit this interface and return prioritized, evidence-backed findings."

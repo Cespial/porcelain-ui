@@ -1,0 +1,4 @@
+interface:
+  display_name: "Porcelain Harvest UI"
+  short_description: "Turn UI references into reconstructible evidence"
+  default_prompt: "Use $porcelain-harvest-ui to analyze these UI references and produce an evidence-backed adoption plan."

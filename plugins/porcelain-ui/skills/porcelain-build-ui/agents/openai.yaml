@@ -1,0 +1,4 @@
+interface:
+  display_name: "Porcelain Build UI"
+  short_description: "Build production UI to the Porcelain craft bar"
+  default_prompt: "Use $porcelain-build-ui to build or refine this interface to a production-ready standard."

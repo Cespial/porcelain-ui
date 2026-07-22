@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "build-greenfield-es",
+      "prompt": "Construye una pantalla de ajustes production-ready con el estándar de ui.cespial.co.",
+      "expected_skills": ["porcelain-build-ui"]
+    },
+    {
+      "id": "build-refine-host",
+      "prompt": "Refine this modal, but preserve our existing tokens and public component API.",
+      "expected_skills": ["porcelain-build-ui"]
+    },
+    {
+      "id": "build-design-system",
+      "prompt": "Elevate these form components to a coherent, accessible production system.",
+      "expected_skills": ["porcelain-build-ui"]
+    },
+    {
+      "id": "harvest-video-es",
+      "prompt": "Extrae de este video todas las buenas prácticas de UI y entrégame un plan reconstruible.",
+      "expected_skills": ["porcelain-harvest-ui"]
+    },
+    {
+      "id": "harvest-repository",
+      "prompt": "Analyze this UI repository and landing page; separate observed behavior from inference.",
+      "expected_skills": ["porcelain-harvest-ui"]
+    },
+    {
+      "id": "harvest-and-build",
+      "prompt": "Study these references and then recreate the useful interaction patterns in our app.",
+      "expected_skills": ["porcelain-harvest-ui", "porcelain-build-ui"]
+    },
+    {
+      "id": "review-diff-es",
+      "prompt": "Audita este diff de interfaz y dime si lo aprobarías; no edites archivos.",
+      "expected_skills": ["porcelain-review-ui"]
+    },
+    {
+      "id": "review-visual",
+      "prompt": "Review this rendered flow for responsive, accessibility, and motion regressions.",
+      "expected_skills": ["porcelain-review-ui"]
+    },
+    {
+      "id": "review-and-fix",
+      "prompt": "Review this UI, fix every confirmed issue, and verify the result visually.",
+      "expected_skills": ["porcelain-review-ui", "porcelain-build-ui"]
+    },
+    {
+      "id": "negative-backend",
+      "prompt": "Optimize this PostgreSQL query plan.",
+      "expected_skills": []
+    },
+    {
+      "id": "negative-copy",
+      "prompt": "Rewrite this launch email in a warmer tone.",
+      "expected_skills": []
+    },
+    {
+      "id": "negative-image",
+      "prompt": "Generate a photorealistic product hero image.",
+      "expected_skills": []
+    }
+  ]
+}

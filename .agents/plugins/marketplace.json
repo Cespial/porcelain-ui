@@ -1,0 +1,20 @@
+{
+  "name": "porcelain",
+  "interface": {
+    "displayName": "Porcelain UI"
+  },
+  "plugins": [
+    {
+      "name": "porcelain-ui",
+      "source": {
+        "source": "local",
+        "path": "./plugins/porcelain-ui"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
