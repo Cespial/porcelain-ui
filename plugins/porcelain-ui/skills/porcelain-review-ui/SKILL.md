@@ -21,6 +21,7 @@ Audit an interface as a skeptical release reviewer. Protect task completion, acc
 
 - Read [the review rubric](references/review-rubric.md) for every full audit and for any release verdict. Use its dimension-specific checks and evidence standards.
 - Read [the visual state matrix](references/visual-state-matrix.md) whenever a rendered UI, screenshot, recording, interactive prototype, or browser is available. Use it to choose state, viewport, theme, input, and motion coverage without creating a wasteful Cartesian product.
+- Read [the apple-motion lens](references/motion-apple-lens.md) whenever the change includes drag, direct manipulation, interruptible transitions, morphing surfaces, or gesture continuity. Apply its gesture-physics gates (response, spatial consistency, interruptibility, direct manipulation, velocity handoff, momentum projection) in addition to the rubric's Motion section, and do not approve gesture motion from source constants alone.
 
 ## Audit sequence
 
