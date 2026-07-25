@@ -33,6 +33,7 @@ Read only the references required for the active work:
 
 - Always read [porcelain-profile.md](references/porcelain-profile.md) and [quality-gate.md](references/quality-gate.md).
 - Read [interaction-and-motion.md](references/interaction-and-motion.md) when the change includes state transitions, overlays, drag, morphing, canvas, hover, focus choreography, or continuous animation.
+- Read [motion-refine-polish.md](references/motion-refine-polish.md) when running the `refine` command (align existing motion values to the token vocabulary) or the `polish` command (layer the open/close and hover rules onto interactive surfaces) over a surface that already exists.
 - Read [composition-and-trust.md](references/composition-and-trust.md) for pages, dense application surfaces, AI output, legal or financial data, sources, destructive actions, responsive prioritization, or product copy.
 - Read [registry-and-engines.md](references/registry-and-engines.md) before adding a component, dependency, interaction engine, registry item, or reusable public API.
 
